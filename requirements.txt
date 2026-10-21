@@ -1,0 +1,7 @@
+# Activate virtual environment if not already active
+# Windows:
+.\venv\Scripts\activate
+# or: .\.venv\Scripts\activate
+
+# Export packages
+pip freeze > requirements.txt

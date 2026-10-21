@@ -1,0 +1,14 @@
+=== UNIVERSITY ACADEMIC TRANSCRIPT ===
+Student ID: S001
+Student Name: Alice Smith
+College/Department: CSE
+Major: Computer Science
+Overall GPA: 3.00
+
+=======================================
+Course ID   Course Name                   Credits Semester    Status      Grade   Grade Pts 
+=======================================
+CS101       Intro to Programming          4       Test Term   Enrolling   N/A     N/A       
+CS101       Intro to Programming          4       Test Term   Enrolling   N/A     N/A       
+CS101       Intro to Programming          4       Test Term   Enrolling   N/A     N/A       
+CS101       Intro to Programming          4       Fall 2025   Passed      B       3.00      
