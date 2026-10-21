@@ -30,15 +30,15 @@ Database Concepts Demonstrated
 - Test-data generation and edge-case validation
 Main Data Entities
 The design is expected to represent entities such as:
-Entity	Purpose
-Student	Stores student records
-Instructor	Stores instructor details and department affiliation
-Department	Represents academic departments
-Course	Stores course information, credits, and course type
-Section	Represents a course offering for a semester, including instructor and capacity
-Semester	Represents academic terms
-Enrollment	Connects students with sections and stores enrollment status and results
-CoursePrereq	Records prerequisite relationships and minimum passing requirements
+Entity	-Purpose
+Student -	Stores student records
+Instructor - Stores instructor details and department affiliation
+Department -Represents academic departments
+Course - Stores course information, credits, and course type
+Section - Represents a course offering for a semester, including instructor and capacity
+Semester - Represents academic terms
+Enrollment - Connects students with sections and stores enrollment status and results
+CoursePrereq - Records prerequisite relationships and minimum passing requirements
 
 
 Actual table names and fields may differ depending on the implemented schema.
@@ -114,6 +114,7 @@ Testing should cover both normal workflows and invalid cases, including:
 - Grade and GPA queries
 - Permission checks for student, instructor, and administrator roles
 Only mark a test as passed if it has actually been executed and verified.
+
 Learning Outcomes
 This project provides practical experience in translating university requirements into a relational data model, expressing relationships and constraints in SQL, implementing academic business rules, testing edge cases, and considering data integrity, concurrency, and query performance.
 Future Improvements
