@@ -1,0 +1,13 @@
+# Documentation / Reports
+*.docx
+*.pdf
+*.pptx
+
+# Media files
+*.mp4
+*.mkv
+*.mov
+*.avi
+*.png
+*.jpg
+*.jpeg
