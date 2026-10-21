@@ -1,4 +1,5 @@
-University Course Registration and Grade Management System
+UNIVERSITY COURSE REGISTRATION AND GRADE MANAGEMENT SYSTEM
+
 A database design project focused on managing university students, courses, course sections, enrollments, prerequisites, and academic results.
 Overview
 The University Course Registration and Grade Management System is designed to centralize academic records and support common university registration and grade-management workflows. It models the relationships between students, instructors, courses, course sections, semesters, and enrollment records, while defining rules to help maintain accurate and consistent data.
